@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AYAN ROY — 3D & VFX Artist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-ring"></div>
+      <span class="loader-text">LOADING</span>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand" href="#home">Pratik<span class="dot">.</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="toggler-icon"></span>
+        <span class="toggler-icon"></span>
+        <span class="toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#portfolio">Work</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+          <li class="nav-item"><a class="nav-link nav-cta" href="#contact">Let's Talk</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="home" class="hero-section">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-orb orb-1"></div>
+    <div class="hero-orb orb-2"></div>
+    <div class="container hero-content">
+      <div class="row align-items-center min-vh-100">
+        <div class="col-lg-8">
+          <p class="hero-label reveal">— Available for Freelance</p>
+          <h1 class="hero-name reveal">Pratik<br><span class="outline-text">Gain</span></h1>
+          <p class="hero-role reveal">
+            <span id="typed-text"></span><span class="cursor-blink">|</span>
+          </p>
+          <p class="hero-desc reveal">Crafting immersive 3D worlds, fluid motion graphics, and cinematic VFX that make audiences stop scrolling.</p>
+          <div class="hero-btns reveal d-flex flex-wrap gap-3 mt-4">
+            <a href="#portfolio" class="btn btn-primary-glow">View Work <i class="bi bi-arrow-right ms-1"></i></a>
+            <a href="#contact" class="btn btn-ghost">Hire Me</a>
+            <a href="#" class="btn btn-icon" title="Watch Showreel"><i class="bi bi-play-circle"></i> Showreel</a>
+          </div>
+        </div>
+        <div class="col-lg-4 d-none d-lg-flex justify-content-end">
+          <div class="hero-card-float">
+            <div class="hero-stat-card">
+              <span class="stat-num">50+</span>
+              <span class="stat-label">Projects</span>
+            </div>
+            <div class="hero-stat-card">
+              <span class="stat-num">3+</span>
+              <span class="stat-label">Years Exp</span>
+            </div>
+            <div class="hero-stat-card">
+              <span class="stat-num">20+</span>
+              <span class="stat-label">Clients</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section-pad">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-5">
+          <div class="about-img-wrapper reveal-left">
+            <div class="about-img-frame">
+              <img src="https://images.unsplash.com/photo-1535982330050-f1c2fb79ff78?w=600&q=80" alt="Ayan Roy" class="about-img">
+              <div class="img-badge"><i class="bi bi-patch-check-fill"></i> Pro Artist</div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-7">
+          <div class="reveal-right">
+            <p class="section-tag">About Me</p>
+            <h2 class="section-title">I Build <span class="accent">Visual</span> Experiences</h2>
+            <p class="body-text">I'm a 3D Visualizer and Motion Graphics artist based in India with 3+ years of experience working with production houses, agencies, and global clients. I specialise in photorealistic renders, cinematic motion graphics, and VFX compositing.</p>
+            <p class="body-text">My work lives at the intersection of technical precision and artistic vision — each frame is a deliberate decision.</p>
+            <div class="about-stats row g-3 mt-4">
+              <div class="col-6 col-sm-3">
+                <div class="stat-box">
+                  <span class="count" data-target="50">0</span><span class="accent">+</span>
+                  <p>Projects</p>
+                </div>
+              </div>
+              <div class="col-6 col-sm-3">
+                <div class="stat-box">
+                  <span class="count" data-target="3">0</span><span class="accent">+</span>
+                  <p>Years</p>
+                </div>
+              </div>
+              <div class="col-6 col-sm-3">
+                <div class="stat-box">
+                  <span class="count" data-target="20">0</span><span class="accent">+</span>
+                  <p>Clients</p>
+                </div>
+              </div>
+              <div class="col-6 col-sm-3">
+                <div class="stat-box">
+                  <span class="count" data-target="1000">0</span><span class="accent">+</span>
+                  <p>Render Hrs</p>
+                </div>
+              </div>
+            </div>
+            <a href="assets/Final Graphics & Motion Designer Resume[C.V].pdf" class="btn btn-primary-glow mt-4">Download CV <i class="bi bi-download ms-1"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section-pad section-dark">
+    <div class="container">
+      <div class="text-center mb-5 reveal">
+        <p class="section-tag">Expertise</p>
+        <h2 class="section-title">My <span class="accent">Skill</span> Stack</h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3 reveal">
+          <div class="skill-category-card">
+            <div class="skill-cat-icon"><i class="bi bi-box"></i></div>
+            <h5>3D Software</h5>
+            <div class="skill-bars">
+              <div class="skill-item"><span>Blender</span><div class="bar"><div class="bar-fill" data-width="90"></div></div></div>
+              <div class="skill-item"><span>Maya</span><div class="bar"><div class="bar-fill" data-width="75"></div></div></div>
+              <div class="skill-item"><span>Cinema 4D</span><div class="bar"><div class="bar-fill" data-width="80"></div></div></div>
+              <div class="skill-item"><span>3ds Max</span><div class="bar"><div class="bar-fill" data-width="65"></div></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 reveal">
+          <div class="skill-category-card">
+            <div class="skill-cat-icon"><i class="bi bi-film"></i></div>
+            <h5>Motion Graphics</h5>
+            <div class="skill-bars">
+              <div class="skill-item"><span>After Effects</span><div class="bar"><div class="bar-fill" data-width="92"></div></div></div>
+              <div class="skill-item"><span>Premiere Pro</span><div class="bar"><div class="bar-fill" data-width="85"></div></div></div>
+              <div class="skill-item"><span>DaVinci Resolve</span><div class="bar"><div class="bar-fill" data-width="70"></div></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 reveal">
+          <div class="skill-category-card">
+            <div class="skill-cat-icon"><i class="bi bi-layers"></i></div>
+            <h5>VFX</h5>
+            <div class="skill-bars">
+              <div class="skill-item"><span>Nuke</span><div class="bar"><div class="bar-fill" data-width="78"></div></div></div>
+              <div class="skill-item"><span>Houdini</span><div class="bar"><div class="bar-fill" data-width="60"></div></div></div>
+              <div class="skill-item"><span>Fusion</span><div class="bar"><div class="bar-fill" data-width="72"></div></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 reveal">
+          <div class="skill-category-card">
+            <div class="skill-cat-icon"><i class="bi bi-palette"></i></div>
+            <h5>Design</h5>
+            <div class="skill-bars">
+              <div class="skill-item"><span>Photoshop</span><div class="bar"><div class="bar-fill" data-width="88"></div></div></div>
+              <div class="skill-item"><span>Illustrator</span><div class="bar"><div class="bar-fill" data-width="76"></div></div></div>
+              <div class="skill-item"><span>Figma</span><div class="bar"><div class="bar-fill" data-width="65"></div></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section id="portfolio" class="section-pad">
+    <div class="container">
+      <div class="text-center mb-5 reveal">
+        <p class="section-tag">Selected Work</p>
+        <h2 class="section-title">Recent <span class="accent">Projects</span></h2>
+      </div>
+      <!-- Filter Buttons -->
+      <div class="filter-btns text-center mb-5 reveal">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="3d">3D</button>
+        <button class="filter-btn" data-filter="motion">Motion</button>
+        <button class="filter-btn" data-filter="vfx">VFX</button>
+        <button class="filter-btn" data-filter="animation">Animation</button>
+      </div>
+      <!-- Project Grid -->
+      <div class="row g-4" id="projectGrid">
+
+        <div class="col-md-6 col-lg-4 project-item reveal" data-category="3d">
+          <div class="project-card">
+            <div class="project-thumb">
+              <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80" alt="Arch Viz">
+              <div class="project-overlay">
+                <span class="project-cat">3D</span>
+                <h5>Architectural Viz</h5>
+                <p>Interior & exterior photorealistic render</p>
+                <button class="btn-view" onclick="openModal('Architectural Viz','3D photorealistic architectural visualization project for a luxury residential complex.','https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80')">View Project <i class="bi bi-arrow-right"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 project-item reveal" data-category="motion">
+          <div class="project-card">
+            <div class="project-thumb">
+              <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=600&q=80" alt="Motion">
+              <div class="project-overlay">
+                <span class="project-cat">Motion</span>
+                <h5>Brand Motion Kit</h5>
+                <p>Full brand motion identity package</p>
+                <button class="btn-view" onclick="openModal('Brand Motion Kit','Complete motion identity system for a tech startup including logo animation, transitions & social assets.','https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80')">View Project <i class="bi bi-arrow-right"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 project-item reveal" data-category="vfx">
+          <div class="project-card">
+            <div class="project-thumb">
+              <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=600&q=80" alt="VFX">
+              <div class="project-overlay">
+                <span class="project-cat">VFX</span>
+                <h5>Sci-Fi Compositing</h5>
+                <p>Live action VFX integration</p>
+                <button class="btn-view" onclick="openModal('Sci-Fi Compositing','Complex VFX compositing project blending live-action footage with CGI environment and particle effects.','https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=800&q=80')">View Project <i class="bi bi-arrow-right"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 project-item reveal" data-category="animation">
+          <div class="project-card">
+            <div class="project-thumb">
+              <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=600&q=80" alt="Animation">
+              <div class="project-overlay">
+                <span class="project-cat">Animation</span>
+                <h5>Product Animation</h5>
+                <p>360° product turntable & exploded view</p>
+                <button class="btn-view" onclick="openModal('Product Animation','Photorealistic product animation for an electronics brand — 360° turntable with exploded assembly view.','https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=800&q=80')">View Project <i class="bi bi-arrow-right"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 project-item reveal" data-category="3d">
+          <div class="project-card">
+            <div class="project-thumb">
+              <img src="https://images.unsplash.com/photo-1545569341-9eb8b30979d9?w=600&q=80" alt="3D Character">
+              <div class="project-overlay">
+                <span class="project-cat">3D</span>
+                <h5>Character Design</h5>
+                <p>High-res game-ready character</p>
+                <button class="btn-view" onclick="openModal('Character Design','Game-ready character model with full PBR texturing, rigging, and facial blend shapes for real-time engine.','https://images.unsplash.com/photo-1545569341-9eb8b30979d9?w=800&q=80')">View Project <i class="bi bi-arrow-right"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4 project-item reveal" data-category="motion">
+          <div class="project-card">
+            <div class="project-thumb">
+              <img src="https://images.unsplash.com/photo-1504270997636-07ddfbd48945?w=600&q=80" alt="Title Sequence">
+              <div class="project-overlay">
+                <span class="project-cat">Motion</span>
+                <h5>Title Sequence</h5>
+                <p>Cinematic opening title design</p>
+                <button class="btn-view" onclick="openModal('Title Sequence','Cinematic title sequence for a documentary film — combining data visualization and kinetic typography.','https://images.unsplash.com/photo-1504270997636-07ddfbd48945?w=800&q=80')">View Project <i class="bi bi-arrow-right"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section-pad">
+    <div class="container">
+      <div class="text-center mb-5 reveal">
+        <p class="section-tag">Journey</p>
+        <h2 class="section-title">My <span class="accent">Experience</span></h2>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="tl-date">2023 – Present</span>
+            <h5>Senior 3D Artist</h5>
+            <p class="tl-company"><i class="bi bi-building"></i> Pixel Storm Studios, Mumbai</p>
+            <p class="tl-desc">Leading the 3D pipeline for commercial and architectural visualization projects. Mentoring junior artists and managing client deliverables.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="tl-date">2022 – 2023</span>
+            <h5>Motion Graphics Designer</h5>
+            <p class="tl-company"><i class="bi bi-building"></i> Kinetic Media, Bangalore</p>
+            <p class="tl-desc">Designed and animated broadcast packages, title sequences, and social media campaigns for OTT and television clients.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="tl-date">2021 – 2022</span>
+            <h5>VFX Intern</h5>
+            <p class="tl-company"><i class="bi bi-camera-reels"></i> Prime Focus World, Hyderabad</p>
+            <p class="tl-desc">Assisted in compositing and rotoscoping for feature film and OTT projects. Worked with Nuke and After Effects in a professional pipeline.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="tl-date">2020</span>
+            <h5>Diploma — 3D Animation & VFX</h5>
+            <p class="tl-company"><i class="bi bi-mortarboard"></i> Arena Animation, Kolkata</p>
+            <p class="tl-desc">Graduated with distinction. Specialized in 3D modelling, rigging, lighting, and compositing fundamentals.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section-pad section-dark">
+    <div class="container">
+      <div class="text-center mb-5 reveal">
+        <p class="section-tag">Social Proof</p>
+        <h2 class="section-title">Client <span class="accent">Words</span></h2>
+      </div>
+      <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4000">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <div class="testimonial-card mx-auto">
+              <div class="quote-icon"><i class="bi bi-quote"></i></div>
+              <p>"Ayan delivered stunning photorealistic renders that completely transformed our property marketing. The attention to detail in the lighting and materials was exceptional."</p>
+              <div class="testi-author">
+                <img src="https://i.pravatar.cc/60?img=11" alt="Client">
+                <div>
+                  <strong>Rahul Mehta</strong>
+                  <span>Director, Horizon Realty</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="testimonial-card mx-auto">
+              <div class="quote-icon"><i class="bi bi-quote"></i></div>
+              <p>"The product animation Ayan created for our launch campaign exceeded every expectation. It drove a 40% higher engagement rate compared to our previous videos."</p>
+              <div class="testi-author">
+                <img src="https://i.pravatar.cc/60?img=22" alt="Client">
+                <div>
+                  <strong>Priya Sharma</strong>
+                  <span>CMO, Flux Electronics</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="testimonial-card mx-auto">
+              <div class="quote-icon"><i class="bi bi-quote"></i></div>
+              <p>"Working with Ayan on our broadcast package was seamless. He understood our brand instantly and delivered broadcast-quality motion graphics ahead of schedule."</p>
+              <div class="testi-author">
+                <img src="https://i.pravatar.cc/60?img=33" alt="Client">
+                <div>
+                  <strong>Arnav Das</strong>
+                  <span>Creative Head, Spectrum TV</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+          <i class="bi bi-chevron-left"></i>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+          <i class="bi bi-chevron-right"></i>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section-pad">
+    <div class="container">
+      <div class="text-center mb-5 reveal">
+        <p class="section-tag">Get In Touch</p>
+        <h2 class="section-title">Let's <span class="accent">Collaborate</span></h2>
+      </div>
+      <div class="row g-5">
+        <div class="col-lg-5 reveal-left">
+          <p class="body-text">Have a project in mind? I'd love to hear about it. Send a message and I'll get back within 24 hours.</p>
+          <div class="contact-info mt-4">
+            <div class="contact-item"><i class="bi bi-envelope"></i><span>ayan@visualstudio.in</span></div>
+            <div class="contact-item"><i class="bi bi-telephone"></i><span>+91 98765 43210</span></div>
+            <div class="contact-item"><i class="bi bi-geo-alt"></i><span>Kolkata, India</span></div>
+          </div>
+          <div class="social-links mt-4">
+            <a href="#" class="social-link"><i class="bi bi-behance"></i></a>
+            <a href="#" class="social-link"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="social-link"><i class="bi bi-linkedin"></i></a>
+            <a href="#" class="social-link"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-7 reveal-right">
+          <form class="contact-form" id="contactForm">
+            <div class="row g-3">
+              <div class="col-sm-6">
+                <div class="form-floating-custom">
+                  <input type="text" placeholder="Your Name" required>
+                  <label>Your Name</label>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="form-floating-custom">
+                  <input type="email" placeholder="Email Address" required>
+                  <label>Email Address</label>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="form-floating-custom">
+                  <input type="text" placeholder="Project Type">
+                  <label>Project Type</label>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="form-floating-custom">
+                  <textarea rows="5" placeholder="Tell me about your project..."></textarea>
+                  <label>Message</label>
+                </div>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-primary-glow w-100">Send Message <i class="bi bi-send ms-2"></i></button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner d-flex flex-wrap justify-content-between align-items-center gap-3">
+        <a class="footer-logo" href="#home">AR<span class="dot">.</span></a>
+        <div class="footer-links d-flex gap-4">
+          <a href="#about">About</a>
+          <a href="#portfolio">Work</a>
+          <a href="#services">Services</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <p class="footer-copy mb-0">© 2024 Ayan Roy. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX MODAL -->
+  <div id="projectModal" class="modal-overlay" onclick="closeModal(event)">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal()"><i class="bi bi-x-lg"></i></button>
+      <img id="modal-img" src="" alt="">
+      <div class="modal-info">
+        <h4 id="modal-title"></h4>
+        <p id="modal-desc"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- SCROLL TO TOP -->
+  <button id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
